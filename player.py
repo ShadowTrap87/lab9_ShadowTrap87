@@ -8,3 +8,6 @@ Date: 03/14/26
 """
 
 from coin import Coin
+
+class Player:
+    
