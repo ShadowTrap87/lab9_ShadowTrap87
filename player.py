@@ -38,3 +38,8 @@ class Player:
         """Adds 1 coin to player's wallet
         """
         self.__wallet += 1
+
+    def lose_coin(self):
+        """Subtracts 1 coin to player's wallet
+        """
+        self.__wallet -+ 1
