@@ -20,3 +20,8 @@ class Player:
         self.__name = name
         self.__wallet = 20
         self.__coin = Coin()
+
+    def toss_coin(self):
+        """Flips player's coin and updates its side
+        """
+        self.__coin.toss()
