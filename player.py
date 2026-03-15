@@ -33,3 +33,8 @@ class Player:
             str: 'Heads' or 'Tails'
         """
         return self.__coin.get_sideup()
+    
+    def win_coin(self):
+        """Adds 1 coin to player's wallet
+        """
+        self.__wallet += 1
