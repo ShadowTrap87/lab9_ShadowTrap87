@@ -51,3 +51,11 @@ class Player:
             int: Number of coins the player has
         """
         return self.__wallet
+    
+    def get_name(self):
+        """Gets name of player
+
+        Returns:
+            str: Name of player
+        """
+        return self.__name
