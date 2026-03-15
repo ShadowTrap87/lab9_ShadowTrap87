@@ -22,3 +22,11 @@ class Coin:
             self.__sideup = 'Heads'
         else:
             self.__sideup = 'Tails'
+
+    def get_sideup(self):
+        """After being tossed it returns the current side of the coin.
+
+        Returns:
+            str: 'Heads' or 'Tails'
+        """
+        return self.__sideup
