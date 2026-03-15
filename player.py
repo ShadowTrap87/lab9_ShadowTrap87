@@ -43,3 +43,11 @@ class Player:
         """Subtracts 1 coin to player's wallet
         """
         self.__wallet -+ 1
+
+    def get_wallet(self):
+        """Gets the player's current number of coins in wallet
+
+        Returns:
+            int: Number of coins the player has
+        """
+        return self.__wallet
