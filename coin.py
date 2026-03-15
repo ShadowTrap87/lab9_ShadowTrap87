@@ -1,0 +1,9 @@
+"""
+Program Name: Match Coins Game - Coin Class
+Author: Kennett Aguilar-Zaldana
+Purpose: Defines the Coin class, which a single coin is toss, either
+heads or tails
+Starter Code: None
+Date: 03/14/26
+"""
+
