@@ -10,4 +10,13 @@ Date: 03/14/26
 from coin import Coin
 
 class Player:
-    
+    def __init__(self, name):
+        """Initializes a Player with a name, a wallet of 20 coins
+        and a personal Coin to toss
+
+        Args:
+            name (str): Name of player
+        """
+        self.__name = name
+        self.__wallet = 20
+        self.__coin = Coin()
