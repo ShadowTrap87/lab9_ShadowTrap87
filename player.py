@@ -25,3 +25,11 @@ class Player:
         """Flips player's coin and updates its side
         """
         self.__coin.toss()
+    
+    def get_coin_side(self):
+        """Gets the side of the player's coin
+
+        Returns:
+            str: 'Heads' or 'Tails'
+        """
+        return self.__coin.get_sideup()
