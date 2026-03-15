@@ -14,3 +14,11 @@ class Coin:
         """Initializes coin with Heads as the defult side.
         """
         self.__sideup = 'Heads'
+
+    def toss(self):
+        """Randomly sets the coin to either Heads or Tails.
+        """
+        if random.randint(0, 1) == 0:
+            self.__sideup = 'Heads'
+        else:
+            self.__sideup = 'Tails'
