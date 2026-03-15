@@ -10,3 +10,7 @@ Date: 03/14/26
 import random
 
 class Coin:
+    def __init__(self):
+        """Initializes coin with Heads as the defult side.
+        """
+        self.__sideup = 'Heads'
