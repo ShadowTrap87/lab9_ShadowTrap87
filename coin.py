@@ -9,3 +9,4 @@ Date: 03/14/26
 
 import random
 
+class Coin:
