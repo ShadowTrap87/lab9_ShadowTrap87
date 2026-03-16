@@ -38,3 +38,7 @@ def main():
             player1.win_coin()
             player2.lose_coin()
             print("...It's a Match! Player 1 wins a coin.")
+        else:
+            player2.win_coin()
+            player1.lose_coin()
+            print("...No Match! Player 2 wins a coin.")
