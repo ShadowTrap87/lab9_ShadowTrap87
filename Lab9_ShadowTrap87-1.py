@@ -69,3 +69,5 @@ def main():
             print(f"{player2.get_name()} wins!")
         else:
             print("It's a draw!")
+
+main()
