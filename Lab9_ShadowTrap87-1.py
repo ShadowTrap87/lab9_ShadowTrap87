@@ -54,3 +54,6 @@ def main():
         if player2.get_wallet() == 0:
             print(f"\n{player2.get_name()} has run out of coins! Game over.")
             break
+        
+        #Play Again
+        play = input("\nDo you want to toss the coins? (y/n): ")
