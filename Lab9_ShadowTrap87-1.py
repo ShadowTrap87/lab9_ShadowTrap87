@@ -27,3 +27,8 @@ def main():
         print("\nTossing...")
         player1.toss_coin()
         player2.toss_coin()
+
+        side1 = player1.get_coin_side()
+        side2 = player2.get_coin_side()
+        print(f"Player 1 tossed {side1}")
+        print(f"Plater 2 tossed {side2}")
