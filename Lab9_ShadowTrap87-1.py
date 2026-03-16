@@ -42,3 +42,7 @@ def main():
             player2.win_coin()
             player1.lose_coin()
             print("...No Match! Player 2 wins a coin.")
+        
+        #Wallet Display
+        print(f"\n{player1.get_name()} has {player1.get_wallet()} coins.")
+        print(f"\n{player2.get_name()} has {player2.get_wallet()} coins.")
