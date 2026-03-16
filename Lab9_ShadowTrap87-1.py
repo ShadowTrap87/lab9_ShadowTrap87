@@ -31,7 +31,7 @@ def main():
         side1 = player1.get_coin_side()
         side2 = player2.get_coin_side()
         print(f"Player 1 tossed {side1}")
-        print(f"Plater 2 tossed {side2}")
+        print(f"Player 2 tossed {side2}")
 
         #Round Winner
         if side1 == side2:
@@ -45,7 +45,7 @@ def main():
         
         #Wallet Display
         print(f"\n{player1.get_name()} has {player1.get_wallet()} coins.")
-        print(f"\n{player2.get_name()} has {player2.get_wallet()} coins.")
+        print(f"{player2.get_name()} has {player2.get_wallet()} coins.")
 
         #Gameover
         if player1.get_wallet() == 0:
@@ -58,16 +58,16 @@ def main():
         #Play Again
         play = input("\nDo you want to toss the coins? (y/n): ")
 
-        #Results
-        print("\n--- Final Score ---")
-        print(f"{player1.get_name()}: {player1.get_wallet()}")
-        print(f"{player2.get_name()}: {player2.get_wallet()}")
+    #Results
+    print("\n--- Final Score ---")
+    print(f"{player1.get_name()}: {player1.get_wallet()}")
+    print(f"{player2.get_name()}: {player2.get_wallet()}")
 
-        if player1.get_wallet() > player2.get_wallet():
-            print(f"{player1.get_name()} wins!")
-        elif player2.get_wallet() > player1.get_wallet():
-            print(f"{player2.get_name()} wins!")
-        else:
-            print("It's a draw!")
+    if player1.get_wallet() > player2.get_wallet():
+        print(f"{player1.get_name()} wins!")
+    elif player2.get_wallet() > player1.get_wallet():
+        print(f"{player2.get_name()} wins!")
+    else:
+        print("It's a draw!")
 
 main()
