@@ -22,3 +22,8 @@ def main():
    
     #Game Loop
     while play.lower() == 'y':
+        
+        #Coin Toss
+        print("\nTossing...")
+        player1.toss_coin()
+        player2.toss_coin()
