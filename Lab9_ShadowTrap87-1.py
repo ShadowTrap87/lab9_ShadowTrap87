@@ -46,3 +46,8 @@ def main():
         #Wallet Display
         print(f"\n{player1.get_name()} has {player1.get_wallet()} coins.")
         print(f"\n{player2.get_name()} has {player2.get_wallet()} coins.")
+
+        #Gameover
+        if player1.get_wallet() == 0:
+            print(f"\n{player1.get_name()} has ran out of coins! Game over")
+            break
