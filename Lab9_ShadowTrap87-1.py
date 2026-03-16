@@ -9,8 +9,7 @@ Date: 03/15/26
 from player import Player
 
 def main():
-    """Game setup
-    """
+    #Game Setup
     print("--- Coin Match Game ---")
 
     player1 = Player("Player 1")
@@ -20,3 +19,6 @@ def main():
     print(f"{player2.get_name()} has {player2.get_wallet()} coins.")
 
     play = input("\nDo you want to toss the coins? (y/n): ")
+   
+    #Game Loop
+    while play.lower() == 'y':
