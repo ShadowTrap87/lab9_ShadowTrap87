@@ -32,3 +32,9 @@ def main():
         side2 = player2.get_coin_side()
         print(f"Player 1 tossed {side1}")
         print(f"Plater 2 tossed {side2}")
+
+        #Round Winner
+        if side1 == side2:
+            player1.win_coin()
+            player2.lose_coin()
+            print("...It's a Match! Player 1 wins a coin.")
