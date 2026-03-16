@@ -42,7 +42,7 @@ class Player:
     def lose_coin(self):
         """Subtracts 1 coin to player's wallet
         """
-        self.__wallet -+ 1
+        self.__wallet -= 1
 
     def get_wallet(self):
         """Gets the player's current number of coins in wallet
