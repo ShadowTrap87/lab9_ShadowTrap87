@@ -51,3 +51,6 @@ def main():
         if player1.get_wallet() == 0:
             print(f"\n{player1.get_name()} has ran out of coins! Game over")
             break
+        if player2.get_wallet() == 0:
+            print(f"\n{player2.get_name()} has run out of coins! Game over.")
+            break
