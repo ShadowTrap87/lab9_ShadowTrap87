@@ -8,3 +8,5 @@ Date: 03/15/26
 
 from player import Player
 
+def main():
+    
